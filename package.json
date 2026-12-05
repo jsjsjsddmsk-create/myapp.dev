@@ -1,0 +1,22 @@
+{
+  "name": "marawan-dump-cloudflare",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MARAWAN DUMP adapted for Cloudflare Pages Functions",
+  "scripts": {
+    "dev": "wrangler pages dev public",
+    "deploy": "wrangler pages deploy public --project-name marawan-dump"
+  },
+  "dependencies": {
+    "acorn": "^8.15.0",
+    "cheerio": "^1.1.2",
+    "jszip": "^3.10.1",
+    "luaparse": "^0.3.1",
+    "postcss": "^8.5.6",
+    "prettier": "^3.6.2"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
